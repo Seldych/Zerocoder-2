@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+    <div class="container">
+        <h1>Изготовление заказной мебели на заказ</h1>
+        <p>Качественные и стильные решения для вашего дома в скандинавском стиле</p>
+        <a href="{{ url_for('catalog') }}" class="btn-primary">Посмотреть каталог</a>
+    </div>
+</section>
+
+<section class="about">
+    <div class="container">
+        <div class="section-title">
+            <h2>О нашей компании</h2>
+        </div>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Компания "Мебель Дион" специализируется на изготовлении эксклюзивной мебели на заказ уже более 10 лет. Мы создаем предметы мебели, которые не только функциональны, но и отражают индивидуальность каждого клиента.</p>
+                <p>Наша команда профессионалов использует только качественные материалы и современные технологии для создания мебели в скандинавском стиле – с минимальными линиями, натуральными текстурами и функциональным дизайном.</p>
+            </div>
+            <div class="about-image">
+                <div class="wood-texture"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="features">
+    <div class="container">
+        <div class="section-title">
+            <h2>Наши преимущества</h2>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>Натуральные материалы</h3>
+                <p>Используем только качественные древесные породы и безопасные покрытия</p>
+            </div>
+            <div class="feature-card">
+                <h3>Индивидуальный подход</h3>
+                <p>Мебель создается по вашим размерам и с учетом всех пожеланий</p>
+            </div>
+            <div class="feature-card">
+                <h3>Соблюдение сроков</h3>
+                <p>Строгое соблюдение оговоренных сроков производства</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="testimonials">
+    <div class="container">
+        <div class="section-title">
+            <h2>Отзывы клиентов</h2>
+        </div>
+        <div class="testimonial-cards">
+            <div class="testimonial-card">
+                <p>"Заказали кухню по индивидуальному проекту. Результат превзошел все ожидания! Мебель красивая, удобная и очень качественная."</p>
+                <h4>- Анна Петрова</h4>
+            </div>
+            <div class="testimonial-card">
+                <p>"Очень довольны прихожей, сделанной по нашему заказу. Точное соответствие размерам, отличное качество сборки и красивый дизайн."</p>
+                <h4>- Иван Смирнов</h4>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+
+{% block title %}Контакты - Мебель Дион{% endblock %}
+
+{% block content %}
+<section class="contact-header">
+    <div class="container">
+        <div class="section-title">
+            <h1>Свяжитесь с нами</h1>
+            <p>Оставьте заявку и наш менеджер свяжется с вами</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact-form-section">
+    <div class="container">
+        <div class="form-container">
+            <form id="contactForm" method="POST" action="{{ url_for('contact') }}">
+                <div class="form-group">
+                    <label for="name">Ваше имя</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Телефон</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Сообщение</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Расскажите о вашем проекте, размерах помещения, предпочтениях по стилю и материалам..."></textarea>
+                </div>
+                
+                <button type="submit" class="btn-primary">Отправить сообщение</button>
+            </form>
+            
+            <div class="contact-info">
+                <h3>Наши контакты</h3>
+                <ul>
+                    <li>📍 г. Москва, ул. Примерная, д. 10</li>
+                    <li>📞 +7 (495) 123-45-67</li>
+                    <li>✉️ info@mfdion.ru</li>
+                    <li>💬 Telegram: @mfdion_support</li>
+                </ul>
+                
+                <h3>Часы работы</h3>
+                <ul>
+                    <li>Пн-Пт: 9:00 - 19:00</li>
+                    <li>Сб: 10:00 - 16:00</li>
+                    <li>Вс: Выходной</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
