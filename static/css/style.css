@@ -20,6 +20,12 @@ body {
   line-height: 1.6;
   color: var(--accent-color);
   background-color: var(--primary-color);
+  /* Adding subtle furniture pattern as background */
+  background-image: 
+    radial-gradient(#e8e1d1 1px, transparent 1px),
+    radial-gradient(#e8e1d1 1px, transparent 1px);
+  background-size: 40px 40px;
+  background-position: 0 0, 20px 20px;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -96,10 +102,10 @@ main {
 
 /* Герой-секция */
 .hero {
-  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('../../static/images/hero-bg.jpg');
+  background: linear-gradient(rgba(245, 241, 230, 0.7), rgba(245, 241, 230, 0.7)), url('../../static/images/hero-kitchen-furniture.jpg');
   background-size: cover;
   background-position: center;
-  color: var(--white);
+  color: var(--accent-color); /* Changed to use accent color instead of white */
   text-align: center;
   padding: 5rem 0;
   margin-bottom: 3rem;
@@ -108,13 +114,13 @@ main {
 .hero h1 {
   font-size: 2.5rem;
   margin-bottom: 1rem;
-  color: var(--white);
+  color: var(--accent-color);
 }
 
 .hero p {
   font-size: 1.2rem;
   margin-bottom: 2rem;
-  color: var(--white);
+  color: var(--accent-color);
 }
 
 .btn-primary {
@@ -183,25 +189,23 @@ main {
 .about-image {
   position: relative;
   height: 300px;
-  background-color: var(--primary-color);
   border-radius: 8px;
   overflow: hidden;
+  box-shadow: var(--shadow);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.wood-texture {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: url('../../static/images/wood-bg.jpg') center/cover;
-  opacity: 0.8;
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
   transition: var(--transition);
 }
 
-.wood-texture:hover {
-  opacity: 1;
-  transform: scale(1.02);
+.about-image img:hover {
+  transform: scale(1.05);
 }
 
 /* Преимущества */
@@ -292,11 +296,6 @@ main {
   text-align: center;
 }
 
-.catalog-header h1 {
-  color: var(--accent-color);
-  font-size: 2.5rem;
-}
-
 .catalog-filters {
   padding: 2rem 0;
   background-color: var(--white);
@@ -382,7 +381,7 @@ main {
 /* Контакты */
 .contact-header {
   padding: 4rem 0;
-  background: linear-gradient(rgba(245, 241, 230, 0.9), rgba(245, 241, 230, 0.9)), url('../../static/images/contact-bg.jpg');
+  background: linear-gradient(rgba(245, 241, 230, 0.9), rgba(245, 241, 230, 0.9)), url('../../static/images/contact-furniture.jpg');
   background-size: cover;
   background-position: center;
   text-align: center;
